@@ -3,7 +3,8 @@
 File names should be written in Pascal Case. Ex: `MyFile.cpp`
 
 ## Variable Names
-Variables should be written in Camel Case. Ex: `int myVar;`
+Variables should be written in Camel Case. Ex: `int myVar;`  
+Member variables should be prefixed with `m_`. Ex: `int m_myMemVar;`
 
 ## Function Names
 Functions should be written in Pascal Case. Ex: `void MyFunction();`.
