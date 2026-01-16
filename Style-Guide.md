@@ -1,9 +1,12 @@
 # Code Style
 ## File Names
-Utilize pascal case, writing file names like `MyFile.cpp`
+File names should be written in Pascal Case. Ex: `MyFile.cpp`
+
+## Variable Names
+Variables should be written in Camel Case. Ex: `int myVar;`
 
 ## Function Names
-Utilize pascal case, writing functions like `void MyFunction();`.
+Functions should be written in Pascal Case. Ex: `void MyFunction();`.
 
 ## Organization of Data
 There are three ways we should organize our data:  
