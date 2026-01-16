@@ -1,6 +1,9 @@
 # Code Style
+## File Names
+Utilize pascal case, writing file names like `MyFile.cpp`
+
 ## Function Names
-Utilize snake case, writing functions like `void test_func();`.
+Utilize pascal case, writing functions like `void MyFunction();`.
 
 ## Organization of Data
 There are three ways we should organize our data:  
